@@ -1,8 +1,10 @@
 # Weight App
 
-**Version 0.11.11 · Offlinefähiges Ernährungs-, Gewichts- und Trainingstagebuch (PWA)**
+**Version 0.11.15 · Offlinefähiges Ernährungs-, Gewichts- und Trainingstagebuch (PWA)**
 
 Die Weight App funktioniert ohne Benutzerkonto. Persönliche Daten bleiben standardmäßig im lokalen Browser-Speicher (IndexedDB). Die Webseite kann beispielsweise über GitHub Pages bereitgestellt und auf dem Smartphone zum Startbildschirm hinzugefügt werden.
+
+**Neu in 0.11.15:** Fünf einzelne Trainingsprogramme mit vorhandenen Übungen, individuelle Programmvarianten, ergänzende Übungen, kompakte Leiste für laufendes Training mit Pausen-Countdown, neutrale Akzentfarbe (weiß im Dark Mode, anthrazit im Light Mode) einschließlich neutraler Fortschrittsdiagramme. Keine neuen Übungen; Bird Dog mit zwei eigenen schematischen Illustrationen (keine Fotos).
 
 **Neu in 0.11.10:** Dark-Mode-Flächen in Schwarz abgestuft, Geräte-Theme oder manuelle Auswahl in den Einstellungen, neues weißes Hantel-Icon auf Schwarz und stabilere Texteingaben bei mobiler Bildschirmtastatur.
 

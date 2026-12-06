@@ -31,7 +31,7 @@
 .diary-total-pair small{font-weight:450;color:var(--muted);font-size:12px}
 
 /* v0.7 progress overlays */
-.chart-smooth{fill:none;stroke:#3c978e;stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}.chart-prediction{fill:none;stroke:#3c978e;stroke-width:2.2;stroke-dasharray:6 5}.chart-future{fill:var(--blue);opacity:.055}.chart-future-edge{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4;opacity:.5}.chart-options{display:flex;flex-direction:column;gap:9px;margin:10px 0}.chart-options label{display:flex;align-items:center;gap:8px}.chart-options input{accent-color:var(--blue)}.legend i.smooth{background:#3c978e}.legend i.prediction{background:repeating-linear-gradient(90deg,#3c978e 0 6px,transparent 6px 10px)}.goal-forecast{background:var(--sub);border-radius:12px;padding:12px;margin:12px 0}.goal-forecast .footnote{margin:10px 0 0}
+.chart-smooth{fill:none;stroke:var(--blue);stroke-width:2.8;stroke-linecap:round;stroke-linejoin:round}.chart-prediction{fill:none;stroke:var(--blue);stroke-width:2.2;stroke-dasharray:6 5}.chart-future{fill:var(--blue);opacity:.055}.chart-future-edge{stroke:var(--muted);stroke-width:1;stroke-dasharray:3 4;opacity:.5}.chart-options{display:flex;flex-direction:column;gap:9px;margin:10px 0}.chart-options label{display:flex;align-items:center;gap:8px}.chart-options input{accent-color:var(--blue)}.legend i.smooth{background:#3c978e}.legend i.prediction{background:repeating-linear-gradient(90deg,#3c978e 0 6px,transparent 6px 10px)}.goal-forecast{background:var(--sub);border-radius:12px;padding:12px;margin:12px 0}.goal-forecast .footnote{margin:10px 0 0}
 
 /* v0.7.1 — subtle selection and active input feedback */
 .home-metric-card{cursor:pointer;transition:background-color .15s ease,transform .12s ease}
@@ -204,3 +204,25 @@
 
 /* v0.11.14 – gut getrennte Schnell- und Katalogerfassung in der Mahlzeitenauswahl. */
 .meal-picker > .btn.full + .btn.full{margin-top:9px}
+
+/* v0.11.15 — neutrale Akzentfarbe: Funktionen / Charts, Nährwertfarben unverändert */
+:root{--blue:#17191D;--primary-on:#FFFFFF}
+:root[data-theme="dark"]{--blue:#F4F4F4;--primary-on:#101216}
+:root[data-theme="dark"] .btn:not(.secondary):not(.danger):not(.outline),:root[data-theme="dark"] .rest-primary{color:var(--primary-on)}
+:root[data-theme="dark"] .chip.sel,:root[data-theme="dark"] .weekday.done{background:color-mix(in srgb,var(--blue) 14%,var(--surface))}
+:root[data-theme="dark"] .navbtn.active{color:var(--blue)}
+:root[data-theme="dark"] .program-check.checked{color:var(--primary-on);background:var(--blue)}
+/* Programme */
+.program-card{width:100%;text-align:left;color:var(--text);background:var(--sub);border:1px solid var(--line);border-radius:12px;padding:13px;margin:6px 0;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.program-card-main{display:grid;gap:5px}.program-card-main strong{font-size:14px}.program-card-main small{font-size:12px;color:var(--muted)}
+.program-row{display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--line);padding:11px 0}.program-order{font-size:12px;color:var(--muted);min-width:16px}.program-thumb{width:50px;height:50px;border-radius:8px;object-fit:contain;background:var(--sub)}.program-row-main{flex:1;min-width:0;display:grid;gap:4px}.program-row-main strong{font-size:13px}.program-row-main small{font-size:11px;color:var(--muted)}.program-row+.btn{margin-top:15px}.program-delete{margin-top:9px}
+.program-session .split{margin-bottom:6px}.program-session .split h2{margin-bottom:0}.program-session-row{display:flex;align-items:center;gap:7px;border-top:1px solid var(--line);min-height:58px}.program-check{width:36px;height:36px;flex-shrink:0;border-radius:10px;border:1px solid var(--line);background:var(--sub);color:var(--muted);font-size:20px}.program-check.checked{background:var(--blue);color:var(--primary-on);border-color:var(--blue)}.program-session-detail{flex:1;min-width:0;background:transparent;border:0;text-align:left;color:var(--text);display:grid;gap:3px;padding:7px 0}.program-session-detail strong{font-size:12px}.program-session-detail small{font-size:11px;color:var(--muted);line-height:1.35}.program-replace{flex-shrink:0;background:var(--sub);border:1px solid var(--line);color:var(--muted);border-radius:9px;width:34px;height:34px;font-size:19px}.program-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}.program-actions .btn{flex:1;font-size:11px;padding:10px 8px}
+.program-suggest{border:1px solid var(--line);border-radius:11px;padding:11px;margin:0 0 11px}.program-suggest summary{font-size:13px;font-weight:650;cursor:pointer}.program-suggest-item{display:block;width:100%;padding:11px 3px;text-align:left;border:0;border-bottom:1px solid var(--line);background:transparent;color:var(--text);font-size:12px}
+/* Kompakte globale Leiste über der Navigation */
+.active-training-bar{position:fixed;bottom:calc(67px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);width:min(calc(100% - 24px),636px);z-index:18;border:1px solid var(--line);background:var(--sub);color:var(--text);border-radius:12px;padding:8px 11px;min-height:42px;display:flex;align-items:center;gap:6px;box-shadow:0 4px 18px #00000020;text-align:left}.active-training-bar strong{font-size:12px;white-space:nowrap}.active-training-icon{flex-shrink:0;display:flex}.active-training-label{flex:1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;color:var(--muted);font-size:11px}.active-training-time{font-size:12px;font-variant-numeric:tabular-nums;font-weight:650;white-space:nowrap}.active-training-chevron{font-size:17px;color:var(--muted)}
+#app:has(.active-training-bar)>.content{padding-bottom:160px}#app:has(.active-training-bar)>.top+.content{padding-bottom:165px}
+:root.keyboard-open .active-training-bar{display:none}
+@media(max-width:370px){.active-training-bar{width:calc(100% - 14px);padding:8px 7px;gap:4px}.active-training-label{font-size:10px}.active-training-bar strong{font-size:11px}}
+
+/* Neutrale Umrandung für Outline-Aktionen im Hell- und Dunkelmodus */
+.btn.outline{border-color:color-mix(in srgb,var(--blue) 45%,var(--line));color:var(--blue)}

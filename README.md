@@ -1,10 +1,12 @@
 # Weight App
 
-**Version 0.11.8 · Offlinefähiges Ernährungs-, Gewichts- und Trainingstagebuch (PWA)**
+**Version 0.11.11 · Offlinefähiges Ernährungs-, Gewichts- und Trainingstagebuch (PWA)**
 
 Die Weight App funktioniert ohne Benutzerkonto. Persönliche Daten bleiben standardmäßig im lokalen Browser-Speicher (IndexedDB). Die Webseite kann beispielsweise über GitHub Pages bereitgestellt und auf dem Smartphone zum Startbildschirm hinzugefügt werden.
 
-**Neu in 0.11.8:** Drei Panini-Gerichte, Bereinigung von Standard-Dubletten ohne Änderung historischer Nährwerte, Entfernung der redundanten Vergleichskarte auf „Fortschritt“ und dezente Ausrichtungs-/Farbkorrekturen. Abweichende Eigenwerte werden bei Namenskollisionen ausdrücklich als eigene Variante erhalten.
+**Neu in 0.11.10:** Dark-Mode-Flächen in Schwarz abgestuft, Geräte-Theme oder manuelle Auswahl in den Einstellungen, neues weißes Hantel-Icon auf Schwarz und stabilere Texteingaben bei mobiler Bildschirmtastatur.
+
+**Neu in 0.11.9:** Kompakte Lebensmittel- und Getränkelisten (zunächst fünf Einträge, „Alle anzeigen“), neue Einträge oben, automatische Icon-Vorschläge, platzsparende Gerichtseingabe, vorläufig ausgeblendeter Barcode-Scanner und bereinigte Fortschrittsübersicht.
 
 ## 1. Installation und Update
 
@@ -29,10 +31,10 @@ Beim ersten Start führt ein dreistufiger Assistent durch Gewichtsziel, Kalorien
 
 ### Ernährung
 
-- Gemeinsame Suche über Lebensmittel und Gerichte, zusätzliche Filter, zuletzt/häufig verwendet.
+- Gemeinsame Suche über Lebensmittel und Gerichte, zusätzliche Filter, zuletzt/häufig verwendet. Zunächst fünf Einträge je Auswahl, danach auf Wunsch „Alle anzeigen“; analog für Getränke.
 - Mahlzeiten aus mehreren Einträgen zusammenstellen; einheitliche Mengenauswahl für Lebensmittel und Gerichte, wo das Portionsgewicht bekannt ist.
 - Getränke einschließlich Wasser erfassen; Kalorien, Eiweiß und Zucker für passende Portionsgrößen berechnen.
-- Eigene Lebensmittel/Drinks und Gerichte mit Zutaten oder direkten Nährwerten anlegen und bearbeiten.
+- Eigene Lebensmittel/Drinks und Gerichte mit Zutaten oder direkten Nährwerten anlegen und bearbeiten. Neue Einträge stehen direkt oben; passende Icons werden anhand des Namens vorgeschlagen und bleiben manuell auswählbar.
 - Verlauf mit Kalorienbilanz sowie Eiweiß- oder Zuckeranzeige; heutiger Tag bleibt vorläufig. Nicht erfasste Tage sind keine dokumentierten Null-Tage.
 - Werte sind Orientierungshilfen: insbesondere bei Rezepten sind Portionsgrößen und Nährwerte teils geschätzt.
 
@@ -55,6 +57,8 @@ Beim ersten Start führt ein dreistufiger Assistent durch Gewichtsziel, Kalorien
 - Lebensmittel, Getränke und Gerichte bearbeiten oder ausblenden.
 - **JSON exportieren**, **JSON importieren** sowie separat bestätigtes **Alle Daten löschen**.
 - Offline-Cache mit Service Worker; alle vorgesehenen Übungsbilder liegen lokal.
+
+**Barcode-Funktion:** Der Scanner und seine Eingabefelder sind vorläufig aus der Oberfläche ausgeblendet, da die Produktabfrage nicht zuverlässig funktioniert. Bereits gespeicherte Barcodes bleiben in Datensätzen erhalten.
 
 ## 3. Datenmodell und technische Struktur
 
@@ -87,6 +91,9 @@ Die lokale IndexedDB heißt `aufbau-db`; sie enthält u. a. Einstellungen, Gewic
 
 | Version | Änderungen |
 |---|---|
+| **0.11.11** | Ernährung: kompakter Abstand unter Zeitraumüberschrift, Durchschnitt neutral direkt unter der Kalorienbilanz; Erfassungstage-Hinweis und orange Zusatzzeile entfernt. |
+| **0.11.10** | Kontrastreicher Dark Mode, Theme-Auswahl System/Dunkel/Hell, neues PWA-Icon und verbesserte Tastatur-Sichtbarkeit insbesondere auf kleinen iPhones. |
+| **0.11.9** | Kompaktere Lebensmittelauswahl und Getränkeauswahl, direkte Sortierung neuer Einträge, automatische Icon-Vorschläge, platzsparende Gerichtseingabe, Barcode-Scanner vorläufig ausgeblendet und Fortschrittsübersicht gekürzt. |
 | **0.11.8** | Drei Panini-Gerichte, sichere Dublettenbereinigung, Fortschritts-Vergleichskarte entfernt, einheitlichere Kennzahlenausrichtung und Farbsemantik. |
 | **0.11.7** | Süßkartoffelstampf mit Marshmallows auf 400 g Süßkartoffeln skaliert; übrige Zutaten proportional und Nährwerte angepasst. Bestehende unveränderte Standardrezepte werden aktualisiert. |
 | **0.11.6** | Die vier Thanksgiving-Rezepte auf 1 Portion = gesamtes Rezept umgestellt; 0,5 Portion = halbes Rezept. Bestehende unveränderte Vorlagen werden aktualisiert. |
@@ -106,3 +113,8 @@ Die lokale IndexedDB heißt `aufbau-db`; sie enthält u. a. Einstellungen, Gewic
 ### Lizenzhinweis für Übungsbilder
 
 Die lokalen Übungsbilder stammen überwiegend aus [Free Exercise DB](https://github.com/yuhonas/free-exercise-db) (Unlicense). Einzelne Übungen besitzen nur eine Illustration beziehungsweise eine verwandte Bildvariante. Details stehen in `EXERCISE-IMAGE-LICENSE.txt`.
+
+
+### v0.11.12
+- Einstellungen: Ziele ausklappbar, ohne Änderung an bestehenden Zielwerten.
+- Schnelle Kalorienerfassung: Datum, Mahlzeit, kcal sowie optional Eiweiß und Zucker ohne Katalogeintrag; im Tagebuch bearbeitbar/löschbar.

@@ -226,3 +226,16 @@
 
 /* Neutrale Umrandung für Outline-Aktionen im Hell- und Dunkelmodus */
 .btn.outline{border-color:color-mix(in srgb,var(--blue) 45%,var(--line));color:var(--blue)}
+
+/* v0.11.16 – Gewichtsverlauf: reduzierte Legende, platzsparende Optionen und klar getrennte Helligkeiten. */
+:root{--weight-measure:#969CA5;--weight-smooth:#17191D}
+:root[data-theme="dark"]{--weight-measure:#848B96;--weight-smooth:#F4F4F4}
+.chart-weight .chartline{stroke:var(--weight-measure);stroke-width:2.1}
+.chart-weight .chart-smooth{stroke:var(--weight-smooth);stroke-width:3.3}
+.chart-weight .chart-prediction{stroke:var(--weight-smooth)}
+.weight-legend{margin:8px 0 4px;gap:14px}
+.weight-legend i.smooth{background:var(--weight-smooth)}
+.weight-legend i.prediction{background:repeating-linear-gradient(90deg,var(--weight-smooth) 0 6px,transparent 6px 10px)}
+.weight-chart-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;margin:6px 0 4px}
+.weight-chart-options label{min-width:0;gap:6px;white-space:nowrap;font-size:12px}
+.weight-chart-options input{flex-shrink:0;margin:0;accent-color:var(--blue)}

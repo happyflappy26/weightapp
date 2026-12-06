@@ -118,3 +118,6 @@ Die lokalen Übungsbilder stammen überwiegend aus [Free Exercise DB](https://gi
 ### v0.11.12
 - Einstellungen: Ziele ausklappbar, ohne Änderung an bestehenden Zielwerten.
 - Schnelle Kalorienerfassung: Datum, Mahlzeit, kcal sowie optional Eiweiß und Zucker ohne Katalogeintrag; im Tagebuch bearbeitbar/löschbar.
+
+### v0.11.13
+- Fortschritt: „Seit Phasenstart“, Gewichtsdifferenz und Kalorienbilanz platzsparend in einer Zeile, mit sicherem Umbruch auf schmalen Displays.

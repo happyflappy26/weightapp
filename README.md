@@ -119,5 +119,10 @@ Die lokalen Übungsbilder stammen überwiegend aus [Free Exercise DB](https://gi
 - Einstellungen: Ziele ausklappbar, ohne Änderung an bestehenden Zielwerten.
 - Schnelle Kalorienerfassung: Datum, Mahlzeit, kcal sowie optional Eiweiß und Zucker ohne Katalogeintrag; im Tagebuch bearbeitbar/löschbar.
 
+### v0.11.14
+- Schnelle Kalorienerfassung zusätzlich direkt in „Mahlzeit hinzufügen“ verfügbar; bleibt auch in den Einstellungen erhalten.
+- Schnellerfassung verwendet aus der Mahlzeitenansicht heraus Datum und Kategorie der aktuellen Erfassung; beim Abbrechen zurück zur Auswahl.
+- In „Gericht eintragen“ die redundante Kennzeichnung „optional“ beim Portionsgewicht entfernt; die Eingabe bleibt freiwillig.
+
 ### v0.11.13
 - Fortschritt: „Seit Phasenstart“, Gewichtsdifferenz und Kalorienbilanz platzsparend in einer Zeile, mit sicherem Umbruch auf schmalen Displays.
